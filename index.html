@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohomad Nasil — BICT (Hons) undergraduate, Software Engineering and Full-Stack Engineering portfolio." />
+  <meta name="theme-color" content="#07111f" />
+  <title>Mohomad Nasil | Software Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Mohomad Nasil home"><span>MN</span><b>Mohomad Nasil</b></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link nav-cta">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Available for internship opportunities</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Mohomad <span>Nasil</span></h1>
+          <div class="typing-line"><span>I build </span><strong id="typedText">digital products</strong><span class="caret">|</span></div>
+          <p class="hero-description">BICT (Hons) undergraduate focused on Software Engineering and Full-Stack Engineering. I enjoy turning ideas into clean, practical and scalable applications.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="assets/Mohomad_Nasil_CV.pdf" class="btn btn-outline" download>Download CV <i class="fa-solid fa-download"></i></a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/mohomadnasil7-code" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/mohomad-nasil-882524270" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:mohomadnasil7@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+94777492797" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-card">
+            <div class="image-frame"><img src="assets/profile.png" alt="Mohomad Nasil professional portrait"></div>
+            <div class="floating-card stack-card"><i class="fa-solid fa-code"></i><span><b>Developer</b><small>Python · Java · JS</small></span></div>
+            <div class="floating-card degree-card"><i class="fa-solid fa-graduation-cap"></i><span><b>BICT (Hons)</b><small>University of Vavuniya</small></span></div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>Scroll to explore</span><i class="fa-solid fa-arrow-down"></i></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">01 — ABOUT</p><h2>Building with purpose,<br><span>learning with curiosity.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-panel reveal"><div class="quote-mark">“</div><p>Motivated BICT (Honours) undergraduate with a strong interest in Software Engineering and Full-Stack Engineering. Skilled in developing scalable web applications using Python, Java, JavaScript, and the MERN stack.</p><p>I am passionate about designing efficient software solutions, solving problems, and continuously learning emerging technologies.</p><div class="signature"><span>MN</span><div><b>Mohomad Nasil</b><small>Software Engineering & Full-Stack Engineering</small></div></div></div>
+          <div class="facts-grid reveal delay-1">
+            <div class="fact"><span>Education</span><strong>BICT (Hons)</strong><small>University of Vavuniya</small></div>
+            <div class="fact"><span>Period</span><strong>2023 — 2027</strong><small>Undergraduate</small></div>
+            <div class="fact"><span>Location</span><strong>Anuradhapura</strong><small>Sri Lanka</small></div>
+            <div class="fact"><span>Focus</span><strong>Software + Full-Stack</strong><small>Web application development</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading center reveal"><p class="eyebrow">02 — SKILLS</p><h2>My technical <span>toolkit</span></h2><p>Technologies and concepts I use to build, test and improve applications.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-terminal"></i></div><h3>Programming</h3><div class="chips"><span>Python</span><span>Java</span><span>PHP</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal delay-1"><div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Frontend</h3><div class="chips"><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Responsive Design</span></div></article>
+          <article class="skill-card reveal delay-2"><div class="skill-icon"><i class="fa-solid fa-server"></i></div><h3>Backend</h3><div class="chips"><span>Node.js</span><span>Express.js</span><span>Python</span><span>PHP</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><h3>Databases</h3><div class="chips"><span>MySQL</span><span>MongoDB</span></div></article>
+          <article class="skill-card reveal delay-1"><div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span></div></article>
+          <article class="skill-card reveal delay-2"><div class="skill-icon"><i class="fa-solid fa-chart-column"></i></div><h3>Analytics & Core</h3><div class="chips"><span>Power BI</span><span>Tableau</span><span>Excel</span><span>OOP</span><span>DSA</span><span>Testing</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 — PROJECTS</p><h2>Selected work that<br><span>solves real problems.</span></h2></div>
+        <div class="projects-grid">
+          <article class="project-card featured reveal"><div class="project-number">01</div><div class="project-icon"><i class="fa-solid fa-briefcase"></i></div><div class="project-body"><p class="project-type">FULL-STACK · 2026</p><h3>JobConnect</h3><p>A job portal and recruitment management system with separate experiences for job seekers, recruiters and administrators.</p><div class="project-tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div></div></article>
+          <article class="project-card reveal delay-1"><div class="project-number">02</div><div class="project-icon"><i class="fa-solid fa-utensils"></i></div><div class="project-body"><p class="project-type">FULL-STACK · 2026</p><h3>Online Food Ordering</h3><p>Full-stack food ordering application covering authentication, menu management and order processing.</p><div class="project-tags"><span>MERN Stack</span><span>REST API</span><span>MongoDB</span></div></div></article>
+          <article class="project-card reveal"><div class="project-number">03</div><div class="project-icon"><i class="fa-solid fa-hospital"></i></div><div class="project-body"><p class="project-type">DESKTOP · 2025</p><h3>Hospital Management System</h3><p>Desktop system for patient registration, appointment scheduling, billing and medical record management.</p><div class="project-tags"><span>Python</span><span>MySQL</span><span>OOP</span></div></div></article>
+          <article class="project-card reveal delay-1"><div class="project-number">04</div><div class="project-icon"><i class="fa-solid fa-comments"></i></div><div class="project-body"><p class="project-type">WEB APP · 2025</p><h3>Complaint Management System</h3><p>Web-based platform for secure authentication, complaint submission and status tracking.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading center reveal"><p class="eyebrow">04 — JOURNEY</p><h2>Education & <span>certifications</span></h2></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-card"><span>2023 — 2027</span><h3>Bachelor of Information Communication Technology (Hons)</h3><p>University of Vavuniya · Faculty of Technological Studies</p><small>Relevant coursework: Data Structures & Algorithms, Software Engineering, Database Management, OOP.</small></div></div>
+          <div class="timeline-item reveal delay-1"><div class="timeline-dot"></div><div class="timeline-card"><span>2024</span><h3>Python for Beginners</h3><p>University of Moratuwa</p></div></div>
+        </div>
+        <div id="certifications" class="cert-grid">
+          <div class="cert reveal"><i class="fa-brands fa-python"></i><div><b>Python for Beginners</b><small>University of Moratuwa · 2024</small></div></div>
+          <div class="cert reveal delay-1"><i class="fa-solid fa-chart-line"></i><div><b>Google Data Analysis with Python</b><small>IBM · 2026</small></div></div>
+          <div class="cert reveal delay-2"><i class="fa-brands fa-react"></i><div><b>JavaScript Programming with React, Node & MongoDB</b><small>IBM · 2026</small></div></div>
+          <div class="cert reveal"><i class="fa-brands fa-html5"></i><div><b>Introduction to Web Development with HTML, CSS & JavaScript</b><small>IBM · 2026</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap reveal">
+        <div class="contact-copy"><p class="eyebrow">05 — CONTACT</p><h2>Let's build something <span>great.</span></h2><p>I'm open to Software Engineering and Full-Stack Engineering internship opportunities, collaborations and interesting projects.</p><div class="contact-details"><a href="mailto:mohomadnasil7@gmail.com"><i class="fa-solid fa-envelope"></i> mohomadnasil7@gmail.com</a><a href="tel:+94777492797"><i class="fa-solid fa-phone"></i> +94 777 492 797</a><span><i class="fa-solid fa-location-dot"></i> Anuradhapura, Sri Lanka</span></div></div>
+        <form class="contact-form" id="contactForm"><div class="input-row"><label>Name<input name="name" type="text" placeholder="Your name" required></label><label>Email<input name="email" type="email" placeholder="you@example.com" required></label></div><label>Subject<input name="subject" type="text" placeholder="Internship / Project / Collaboration" required></label><label>Message<textarea name="message" rows="6" placeholder="Tell me about your idea..." required></textarea></label><button class="btn btn-primary" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button><p class="form-note" id="formNote">This form opens your email app — no backend required.</p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Mohomad Nasil</span><span>Designed & built with HTML, CSS & JavaScript</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
